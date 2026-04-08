@@ -1,0 +1,139 @@
+nohup: ignoring input
+ 
+ -------------- celery@dev23 v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-106-generic-x86_64-with-glibc2.35 2026-04-06 13:38:56
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         scraper:0x700453f24700
+- ** ---------- .> transport:   redis://localhost:6379/0
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 12 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . app.workers.scraper.seed_mock_data
+
+[2026-04-06 13:38:57,026: INFO/MainProcess] Connected to redis://localhost:6379/0
+[2026-04-06 13:38:57,029: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-06 13:38:58,044: INFO/MainProcess] mingle: all alone
+[2026-04-06 13:38:58,052: INFO/MainProcess] celery@dev23 ready.
+[2026-04-06 13:38:58,900: INFO/MainProcess] Task app.workers.scraper.seed_mock_data[3eed374b-9569-4ee7-9a99-b6c0a1d78658] received
+[2026-04-06 13:38:58,953: WARNING/ForkPoolWorker-8] Mock data seeded successfully!
+[2026-04-06 13:38:58,954: INFO/ForkPoolWorker-8] Task app.workers.scraper.seed_mock_data[3eed374b-9569-4ee7-9a99-b6c0a1d78658] succeeded in 0.05232362499918963s: None
+
+Restarting celery worker (/home/dev23/work/shop_sphere/backend/venv/bin/celery -A app.workers.scraper worker --loglevel=info)
+ 
+ -------------- celery@dev23 v5.6.3 (recovery)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-106-generic-x86_64-with-glibc2.35 2026-04-06 23:00:20
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         scraper:0x7d2175ffb8b0
+- ** ---------- .> transport:   redis://localhost:6379/0
+- ** ---------- .> results:     disabled://
+- *** --- * --- .> concurrency: 12 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . app.workers.scraper.seed_mock_data
+
+[2026-04-06 23:00:21,297: INFO/MainProcess] Connected to redis://localhost:6379/0
+[2026-04-06 23:00:21,299: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-06 23:00:22,305: INFO/MainProcess] mingle: all alone
+[2026-04-06 23:00:22,321: INFO/MainProcess] celery@dev23 ready.
+[2026-04-06 23:00:25,175: WARNING/MainProcess] consumer: Connection to broker lost. Trying to re-establish the connection...
+Traceback (most recent call last):
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/retry.py", line 120, in call_with_retry
+    return do()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1115, in <lambda>
+    lambda: command(*args, **kwargs),
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1159, in try_read
+    return conn.read_response(disconnect_on_error=False, push_request=True)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 1342, in read_response
+    response = self._parser.read_response(disable_decoding=disable_decoding)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/_parsers/resp2.py", line 15, in read_response
+    result = self._read_response(disable_decoding=disable_decoding)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/_parsers/resp2.py", line 25, in _read_response
+    raw = self._buffer.readline()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/_parsers/socket.py", line 115, in readline
+    self._read_from_socket()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/_parsers/socket.py", line 68, in _read_from_socket
+    raise ConnectionError(SERVER_CLOSED_CONNECTION_ERROR)
+redis.exceptions.ConnectionError: Connection closed by server.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 1003, in connect_check_health
+    sock = self._connect()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 1515, in _connect
+    raise err
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 1499, in _connect
+    sock.connect(socket_address)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/celery/worker/consumer/consumer.py", line 346, in start
+    blueprint.start(self)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/celery/bootsteps.py", line 116, in start
+    step.start(parent)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/celery/worker/consumer/consumer.py", line 788, in start
+    c.loop(*c.loop_args())
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/celery/worker/loops.py", line 97, in asynloop
+    next(loop)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/kombu/asynchronous/hub.py", line 377, in create_loop
+    cb(*cbargs)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/kombu/transport/redis.py", line 1394, in on_readable
+    self.cycle.on_readable(fileno)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/kombu/transport/redis.py", line 579, in on_readable
+    chan.handlers[type]()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/kombu/transport/redis.py", line 931, in _receive
+    ret.append(self._receive_one(c))
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/kombu/transport/redis.py", line 941, in _receive_one
+    response = c.parse_response()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1161, in parse_response
+    response = self._execute(conn, try_read)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1114, in _execute
+    response = conn.retry.call_with_retry(
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/retry.py", line 127, in call_with_retry
+    fail(error, failures)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1111, in failure_callback
+    self._reconnect(conn, error, failure_count, start_time, command_name)
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/client.py", line 1085, in _reconnect
+    conn.connect()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 976, in connect
+    self.retry.call_with_retry(
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/retry.py", line 132, in call_with_retry
+    raise error
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/retry.py", line 120, in call_with_retry
+    return do()
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 977, in <lambda>
+    lambda: self.connect_check_health(
+  File "/home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/redis/connection.py", line 1025, in connect_check_health
+    raise e
+redis.exceptions.ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+[2026-04-06 23:00:25,180: WARNING/MainProcess] /home/dev23/work/shop_sphere/backend/venv/lib/python3.10/site-packages/celery/worker/consumer/consumer.py:397: CPendingDeprecationWarning: 
+In Celery 5.1 we introduced an optional breaking change which
+on connection loss cancels all currently executed tasks with late acknowledgement enabled.
+These tasks cannot be acknowledged as the connection is gone, and the tasks are automatically redelivered
+back to the queue. You can enable this behavior using the worker_cancel_long_running_tasks_on_connection_loss
+setting. In Celery 5.1 it is set to False by default. The setting will be set to True by default in Celery 6.0.
+
+  warnings.warn(CANCEL_TASKS_BY_DEFAULT, CPendingDeprecationWarning)
+
+[2026-04-06 23:00:25,183: ERROR/MainProcess] consumer: Cannot connect to redis://localhost:6379/0: Error 111 connecting to localhost:6379. Connection refused..
+Trying again in 2.00 seconds... (1/100)
+
+
+worker: Warm shutdown (MainProcess)

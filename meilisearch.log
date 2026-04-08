@@ -1,0 +1,58 @@
+nohup: ignoring input
+
+888b     d888          d8b 888 d8b                                            888
+8888b   d8888          Y8P 888 Y8P                                            888
+88888b.d88888              888                                                888
+888Y88888P888  .d88b.  888 888 888 .d8888b   .d88b.   8888b.  888d888 .d8888b 88888b.
+888 Y888P 888 d8P  Y8b 888 888 888 88K      d8P  Y8b     "88b 888P"  d88P"    888 "88b
+888  Y8P  888 88888888 888 888 888 "Y8888b. 88888888 .d888888 888    888      888  888
+888   "   888 Y8b.     888 888 888      X88 Y8b.     888  888 888    Y88b.    888  888
+888       888  "Y8888  888 888 888  88888P'  "Y8888  "Y888888 888     "Y8888P 888  888
+
+Config file path:	"none"
+Database path:		"./data.ms"
+Server listening on:	"http://localhost:7700"
+Environment:		"development"
+Commit SHA:		"8dd5a9511e7757b72883c07efba34c05213f78f6"
+Commit date:		"2026-03-26T16:31:06Z"
+Package version:	"1.41.0"
+
+Thank you for using Meilisearch!
+
+
+We collect anonymized analytics to improve our product and your experience. To learn more, including how to turn off analytics, visit our dedicated documentation page: https://www.meilisearch.com/docs/learn/what_is_meilisearch/telemetry
+
+Anonymous telemetry:	"Enabled"
+Instance UID:		"40fcda7d-be20-4492-81f0-7059295861d6"
+
+A master key has been set. Requests to Meilisearch won't be authorized unless you provide an authentication key.
+
+
+ Meilisearch started with a master key considered unsafe for use in a production environment.
+
+ A master key of at least 16 bytes will be required when switching to a production environment.
+
+
+We generated a new secure master key for you (you can safely use this token):
+
+>> --master-key PFbwHLZPQWrMFmX7s249Mryij0MM38mLzrjg4IQkPU0 <<
+
+Restart Meilisearch with the argument above to use this new and secure master key.
+
+Check out Meilisearch Cloud!	https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=engine&utm_medium=cli
+Documentation:			https://www.meilisearch.com/docs
+Source code:			https://github.com/meilisearch/meilisearch
+Discord:			https://discord.meilisearch.com
+
+[2m2026-04-06T08:07:16.953689Z[0m [32m INFO[0m [2mactix_server::builder[0m[2m:[0m starting 12 workers
+[2m2026-04-06T08:07:16.953726Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m Actix runtime found; starting in Actix runtime
+[2m2026-04-06T08:07:16.953732Z[0m [32m INFO[0m [2mactix_server::server[0m[2m:[0m starting service: "actix-web-service-127.0.0.1:7700", workers: 12, listening on: 127.0.0.1:7700
+[2m2026-04-06T08:08:58.907848Z[0m [32m INFO[0m [1mHTTP request[0m[1m{[0m[3mmethod[0m[2m=[0mPUT [3mhost[0m[2m=[0m"localhost:7700" [3mroute[0m[2m=[0m/indexes/products/settings/filterable-attributes [3mquery_parameters[0m[2m=[0m [3muser_agent[0m[2m=[0mMeilisearch Python (v0.40.0) [3mstatus_code[0m[2m=[0m202[1m}[0m[2m:[0m [2mmeilisearch[0m[2m:[0m close [3mtime.busy[0m[2m=[0m447µs [3mtime.idle[0m[2m=[0m2.33ms
+[2m2026-04-06T08:08:58.919911Z[0m [32m INFO[0m [2mindex_scheduler::scheduler[0m[2m:[0m A batch of tasks was successfully completed with 1 successful tasks and 0 failed tasks.
+[2m2026-04-06T08:08:58.952838Z[0m [32m INFO[0m [1mHTTP request[0m[1m{[0m[3mmethod[0m[2m=[0mPOST [3mhost[0m[2m=[0m"localhost:7700" [3mroute[0m[2m=[0m/indexes/products/documents [3mquery_parameters[0m[2m=[0m [3muser_agent[0m[2m=[0mMeilisearch Python (v0.40.0) [3mstatus_code[0m[2m=[0m202[1m}[0m[2m:[0m [2mmeilisearch[0m[2m:[0m close [3mtime.busy[0m[2m=[0m403µs [3mtime.idle[0m[2m=[0m2.69ms
+[2m2026-04-06T08:08:58.952879Z[0m [32m INFO[0m [2mmilli::update::new::indexer::guess_primary_key[0m[2m:[0m Primary key was not specified in index. Inferred to 'id'
+[2m2026-04-06T08:08:59.221721Z[0m [32m INFO[0m [2mindex_scheduler::scheduler::process_index_operation[0m[2m:[0m document indexing done [3mindexing_result[0m[2m=[0mDocumentAdditionResult { indexed_documents: 2, number_of_documents: 2 } [3mprocessed_in[0m[2m=[0m268.967504ms
+[2m2026-04-06T08:08:59.225492Z[0m [32m INFO[0m [2mindex_scheduler::scheduler[0m[2m:[0m A batch of tasks was successfully completed with 1 successful tasks and 0 failed tasks.
+[2m2026-04-06T08:09:12.642955Z[0m [32m INFO[0m [1mHTTP request[0m[1m{[0m[3mmethod[0m[2m=[0mPOST [3mhost[0m[2m=[0m"localhost:7700" [3mroute[0m[2m=[0m/indexes/products/search [3mquery_parameters[0m[2m=[0m [3muser_agent[0m[2m=[0mMeilisearch Python (v0.40.0) [3mstatus_code[0m[2m=[0m200[1m}[0m[2m:[0m [2mmeilisearch[0m[2m:[0m close [3mtime.busy[0m[2m=[0m313µs [3mtime.idle[0m[2m=[0m654µs
+[2m2026-04-06T09:32:42.299259Z[0m [32m INFO[0m [1mHTTP request[0m[1m{[0m[3mmethod[0m[2m=[0mPOST [3mhost[0m[2m=[0m"localhost:7700" [3mroute[0m[2m=[0m/indexes/products/search [3mquery_parameters[0m[2m=[0m [3muser_agent[0m[2m=[0mMeilisearch Python (v0.40.0) [3mstatus_code[0m[2m=[0m200[1m}[0m[2m:[0m [2mmeilisearch[0m[2m:[0m close [3mtime.busy[0m[2m=[0m303µs [3mtime.idle[0m[2m=[0m625µs
+[2m2026-04-06T09:36:44.808182Z[0m [32m INFO[0m [1mHTTP request[0m[1m{[0m[3mmethod[0m[2m=[0mPOST [3mhost[0m[2m=[0m"localhost:7700" [3mroute[0m[2m=[0m/indexes/products/search [3mquery_parameters[0m[2m=[0m [3muser_agent[0m[2m=[0mMeilisearch Python (v0.40.0) [3mstatus_code[0m[2m=[0m200[1m}[0m[2m:[0m [2mmeilisearch[0m[2m:[0m close [3mtime.busy[0m[2m=[0m8.61ms [3mtime.idle[0m[2m=[0m759µs

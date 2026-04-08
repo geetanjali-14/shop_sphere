@@ -1,0 +1,17 @@
+nohup: ignoring input
+INFO:     Started server process [51817]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60244 - "POST /api/trigger-mock-scrape HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51094 - "GET /api/search?q=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "GET /api/search?q=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58514 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58540 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49032 - "GET /api/search?q=Apple HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49032 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [51817]
